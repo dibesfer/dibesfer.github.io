@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="/ferscript.js"></script>
+</head>
+
+<body>
+    <p id="demo"></p>
+    <button onclick="newWord()">Más</button>
+
+    <script>
+
+        let words = [
+            "FUTURO",
+            "ALEGRE",
+            "AMOR",
+            "PASADO",
+            "MUERTE",
+            "SOL",
+            "FERTIL",
+            "TRISTE",
+            "DESTRUIR",
+            "FEMENINO",
+            "TAL VEZ",
+            "CONSTRUIR",
+            "DULCE",
+            "RUIDO",
+            "MANTENER",
+            "PRESENTE",
+            "SIEMPE",
+            "ENVIDIA",
+            "ENFADO",
+            "ESTERIL",
+            "NO",
+            "VIDA",
+            "MÚSICA",
+            "NUNCA",
+            "AMISTAD",
+            "RABIA",
+            "SALADO",
+            "LUNA",
+            "SÍ",
+            "SORPRESA",
+            "MASCULINO",
+            "FELIZ"
+        ]
+
+        let oldrnd
+
+        function newWord(){
+            
+            let rnd = randomInt(0, words.length - 1)
+            
+            while (oldrnd == rnd){
+                rnd = randomInt(0, words.length - 1)
+            }
+            oldrnd = rnd
+            demo.textContent = words[rnd]
+        }
+
+        newWord()
+
+    </script>
+</body>
+
+</html>
